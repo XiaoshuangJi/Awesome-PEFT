@@ -140,6 +140,9 @@
 |2025|RepLoRA: Reparameterizing Low-rank Adaptation via the Perspective of Mixture of Experts|RepLoRA|ICML|[[PDF](https://openreview.net/pdf?id=Sg8ZqQ9J6W)]|
 |2025|mLoRA: Fine-Tuning LoRA Adapters via Highly-Efficient Pipeline Parallelism in Multiple GPUs|mLoRA|VLDB|[[PDF](https://arxiv.org/pdf/2312.02515)]|
 |2025|Activated LoRA: Fine-tuned LLMs for Intrinsics|ALoRA|NeurIPS|[[PDF](https://arxiv.org/pdf/2504.12397)]|
+|2025|AdaMSS: Adaptive Multi-Subspace Approach for Parameter-Efficient Fine-Tuning|AdaMSS|NeurIPS|[[PDF](https://openreview.net/pdf?id=8ZdWmpYxT0)][[CODE](https://github.com/jzheng20/NeurIPS2025-AdaMSS)]|
+|2025|FALQON: Accelerating LoRA Fine-tuning with Low-Bit Floating-Point Arithmetic|FALQON|NeurIPS|[[PDF](https://arxiv.org/pdf/2510.24061)][[CODE](https://github.com/iamkanghyunchoi/falqon)]|
+|2025|F-Adapter: Frequency-Adaptive Parameter-Efficient Fine-Tuning in Scientific Machine Learning|F-Adapter|NeurIPS|[[PDF](https://arxiv.org/pdf/2509.23173)][[CODE](https://github.com/fogradio/F-Adapter)]|
 |2025|MoRA: High-Rank Updating for Parameter-Efﬁcient Fine-Tuning|MoRA|arXiv|[[PDF](https://arxiv.org/pdf/2405.12130)][[CODE](https://github.com/kongds/MoRA)]|
 |2025|Balancing LoRA Performance and Efficiency with Simple Shard Sharing|MiSS|arXiv|[[PDF](https://arxiv.org/pdf/2409.15371)][[CODE](https://github.com/JL-er/MiSS)]|
 |2026|LoRAFusion: Efficient LoRA Fine-Tuning for LLMs|LoRAFusion|EuroSys|[[PDF](https://arxiv.org/pdf/2510.00206)][[CODE](https://github.com/CentML/lorafusion)]|
@@ -156,6 +159,12 @@
 |2026|MoSA: Mosaic Shared Adaptation of Large Language Models|MoSA|ICLR|[[PDF](https://openreview.net/pdf?id=jg8JIKBAlb)]|
 |2026|PiCa: Parameter-Efficient Fine-Tuning with Column Space Projection|PiCa|ICLR|[[PDF](https://openreview.net/pdf?id=32G5SjCAMV)]|
 |2026|FlexLoRA: Entropy-Guided Flexible Low-Rank Adaptation|FlexLoRA|ICLR|[[PDF](https://openreview.net/pdf?id=tqnkbdYWWm)]|
+|2026|Stable-LoRA: Stabilizing Feature Learning of Low-Rank Adaptation|Stable-LoRA|ICLR|[[PDF](https://arxiv.org/pdf/2603.05204)][[CODE](https://github.com/yize-wu/Stable-LoRA)]|
+|2026|LoRAGen: Structure-Aware Weight Space Learning for LoRA Generation|LoRAGen|ICLR|[[PDF](https://openreview.net/pdf?id=mrafO7aTYj)][[CODE](https://github.com/tsinghua-fib-lab/LoRAGen)]|
+|2026|Memba: Membrane-driven Parameter-Efficient Fine-Tuning for Mamba|Memba|ICLR|[[PDF](https://arxiv.org/pdf/2506.18184)][[CODE](https://github.com/Intelligent-Computing-Lab-Panda/Memba)]|
+|2026|LoRA-DA: Data-Aware Initialization for Low-Rank Adaptation via Asymptotic Analysis|LoRA-DA|ICML|[[PDF](https://arxiv.org/pdf/2510.24561)][[CODE](https://github.com/zqy0126/LoRA-DA)]|
+|2026|When Is Rank-1 Enough? Geometry-Guided Initialization for Parameter-Efficient Fine-Tuning|Gap-Init|ICML|[[PDF](https://arxiv.org/pdf/2602.01522)][[CODE](https://github.com/HaoranZhao2000/Gap-Init)]|
+|2026|Compress then Merge: From Multiple LoRAs into One Low-Rank Adapter|CtM|ICML|[[PDF](https://arxiv.org/pdf/2606.03723)][[CODE](https://github.com/ZhengbaoHe/compress-then-merge)]|
 
 ### PEFT with other techs
 |Year|Paper Title|Proposed Method|Venue and Year|Materials|
@@ -193,7 +202,12 @@
 |2025|Federated Residual Low-Rank Adaptation of Large Language Models|FRLoRA|ICLR|[[PDF](https://openreview.net/pdf?id=e0rQRMUhs7)]|
 |2025|A Stronger Mixture of Low-Rank Experts for Fine-Tuning Foundation Models|MoELoRA_Riemannian|ICML|[[PDF](https://openreview.net/pdf?id=yqyEUcGreT)][[CODE](https://github.com/THUDM/MoELoRA_Riemannian)]|
 |2025|IntLoRA: Integral Low-rank Adaptation of Quantized Diffusion Models|IntLoRA|ICML|[[PDF](https://openreview.net/pdf?id=K3QoqobsiR)][[CODE](https://github.com/csguoh/IntLoRA)]|
+|2025|S'MoRE: Structural Mixture of Residual Experts for Parameter-Efficient LLM Fine-tuning|S'MoRE|NeurIPS|[[PDF](https://arxiv.org/pdf/2504.06426)][[CODE](https://github.com/ZimpleX/SMoRE-LLM)]|
 |2026|SHE-LoRA: Selective Homomorphic Encryption for Federated Tuning with Heterogeneous LoRA|SHE-LoRA|ICLR|[[PDF](https://openreview.net/pdf?id=PWChrnrw7Z)][[CODE](https://github.com/liyan2015/SHE-LoRA)]|
+|2026|LoRA-Mixer: Coordinate Modular LoRA Experts Through Serial Attention Routing|LoRA-Mixer|ICLR|[[PDF](https://arxiv.org/pdf/2507.00029)][[CODE](https://github.com/hustcselwb/LoRA-Mixer)]|
+|2026|Co-LoRA: Collaborative Model Personalization on Heterogeneous Multi-Modal Clients|Co-LoRA|ICLR|[[PDF](https://arxiv.org/pdf/2506.11024)]|
+|2026|FedRot-LoRA: Mitigating Rotational Misalignment in Federated LoRA|FedRot-LoRA|ICML|[[PDF](https://arxiv.org/pdf/2602.23638)][[CODE](https://github.com/haoran-zh/FedRot-LoRA)]|
+|2026|Task-Driven Subspace Decomposition for Knowledge Sharing and Isolation in LoRA-based Continual Learning|LoDA|ICML|[[PDF](https://arxiv.org/pdf/2603.00191)][[CODE](https://github.com/HHHLF/LoDA_ICML2026)]|
 |2026|SOLAR: Subspace-Oriented Lightweight Adapter Reparameterization for Scalable PEFT Compression|SOLAR|arXiv|[[PDF](https://arxiv.org/abs/2604.08368)][[CODE](https://github.com/mahmoudsajjadi/solar-peft)]|
 ### Libraries
 * AdapterHub:
