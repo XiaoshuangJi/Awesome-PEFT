@@ -79,10 +79,9 @@
 |2024|PiSSA: Principal Singular Values and Singular Vectors Adaptation of Large Language Models|PiSSA|NeurIPS|[[PDF](https://arxiv.org/pdf/2404.02948)][[CODE](https://github.com/GraphPKU/PiSSA)]|
 |2024|CorDA: Context-Oriented Decomposition Adaptation of Large Language Models for Task-Aware Parameter-Efficient Fine-tuning|CorDA|NeurIPS|[[PDF](https://openreview.net/pdf?id=Gi00NVru6n)][[CODE](https://github.com/iboing/CorDA)]|
 |2024|ReFT: Representation Finetuning for Language Models|ReFT|NeurIPS|[[PDF](https://arxiv.org/pdf/2404.03592)][[CODE](https://github.com/stanfordnlp/pyreft)]|
-|2024|BLoB: Bayesian Low-Rank Adaptation by Backpropagation for Large Language Models|BLoB|NeurIPS|[[PDF](https://arxiv.org/pdf/2406.11675)][[CODE](https://arxiv.org/pdf/2406.11675)]|
+|2024|BLoB: Bayesian Low-Rank Adaptation by Backpropagation for Large Language Models|BLoB|NeurIPS|[[PDF](https://arxiv.org/pdf/2406.11675)][[CODE](https://github.com/Wang-ML-Lab/bayesian-peft)]|
 |2024|Spectral Adapter: Fine-Tuning in Spectral Space|Spectral adapter|NeurIPS|[[PDF](https://openreview.net/pdf?id=UoxuaOGV6B)][[CODE](https://github.com/pilancilab/spectral_adapter)]|
 |2024|3-in-1: 2D Rotary Adaptation for Efficient Finetuning, Efficient Batching and Composability|RoAd|NeurIPS|[[PDF](https://arxiv.org/pdf/2409.00119)][[CODE](https://github.com/BaohaoLiao/road)]|
-|2024|Bridging The Gap between Low-rank and Orthogonal Adaptation via Householder Reflection Adaptation|HRA|NeurIPS|[[PDF](https://arxiv.org/pdf/2405.17484)][[CODE](https://github.com/huggingface/peft)]|
 |2024|LoRA-GA: Low-Rank Adaptation with Gradient Approximation|LoRA-GA|NeurIPS|[[PDF](https://proceedings.neurips.cc/paper_files/paper/2024/file/62c4718cc334f6a0a62fb81c4a2095a1-Paper-Conference.pdf)][[CODE](https://github.com/Outsider565/LoRA-GA)]|
 |2024|One Initialization to Rule them All: Fine-tuning via Explained Variance Adaptation|EVA|NeurIPS Workshop|[[PDF](https://openreview.net/pdf?id=X6AOzi82oo)]|
 |2024|SVFT: Parameter-Efficient Fine-Tuning with Singular Vectors|SVFT|NeurIPS Workshop|[[PDF](https://openreview.net/pdf?id=DOUskwCqg5)]|
@@ -107,14 +106,12 @@
 |2025|RaSA: Rank-Sharing Low-Rank Adaptation|RaSA|ICLR|[[PDF](https://openreview.net/pdf?id=GdXI5zCoAt)][[CODE](https://github.com/zwhe99/RaSA)]|
 |2025|Quantum-PEFT: Ultra parameter-efficient fine-tuning|Quantum-PEFT|ICLR|[[PDF](https://openreview.net/pdf?id=dgR6i4TSng)]|
 |2025|SMT: Fine-Tuning Large Language Models with Sparse Matrices|SMT|ICLR|[[PDF](https://openreview.net/pdf?id=GbgCRJedQ7)]|
-|2025|RandLoRA: Full rank parameter-efficient fine-tuning of large models|RandLoRA|ICLR|[[PDF](https://openreview.net/pdf?id=Hn5eoTunHN)]|
 |2025|DeLoRA: Decoupling Angles and Strength in Low-rank Adaptation|DeLoRA|ICLR|[[PDF](https://arxiv.org/pdf/2503.18225)][[CODE](https://github.com/ExplainableML/DeLoRA)]|
 |2025|SaLoRA: Safety-Alignment Preserved Low-Rank Adaptation|SaLoRA|ICLR|[[PDF](https://openreview.net/pdf?id=GOoVzE9nSj)][[CODE](https://github.com/homles11/SaLoRA)]|
 |2025|PaCA: Partial Connection Adaptation for Efficient Fine-Tuning|PaCA|ICLR|[[PDF](https://openreview.net/pdf?id=iYkhxre0In)][[CODE](https://github.com/WooSunghyeon/paca)]|
 |2025|HMoRA: Making LLMs More Effective with Hierarchical Mixture of LoRA Experts|HMoRA|ICLR|[[PDF](https://openreview.net/pdf?id=lTkHiXeuDl)][[CODE](https://github.com/LiaoMengqi/HMoRA)]|
 |2025|LoCA: Location-Aware Cosine Adaptation for Parameter-Efficient Fine-Tuning|LoCA|ICLR|[[PDF](https://openreview.net/pdf?id=4NRjdISWby)]|
 |2025|MeteoRA: Multiple-tasks Embedded LoRA for Large Language Models|MeteoRA|ICLR|[[PDF](https://openreview.net/pdf?id=yOOJwR15xg)]|
-|2025|DeLoRA: Decoupling Angles and Strength in Low-rank Adaptation|DeLoRA|ICLR|[[PDF](https://arxiv.org/pdf/2503.18225)][[CODE](https://github.com/ExplainableML/DeLoRA)]|
 |2025|Merging LoRAs like Playing LEGO: Pushing the Modularity of LoRA to Extremes Through Rank-Wise Clustering|LoRA-LEGO|ICLR|[[PDF](https://openreview.net/pdf?id=j6fsbpAllN)]|
 |2025|KaSA: Knowledge-Aware Singular-Value Adaptation of Large Language Models|KaSA|ICLR|[[PDF](https://openreview.net/pdf?id=OQqNieeivq)][[CODE](https://github.com/juyongjiang/KaSA)]|
 |2025|GeoLoRA: Geometric integration for parameter efficient fine-tuning|GeoLoRA|ICLR|[[PDF](https://openreview.net/pdf?id=bsFWJ0Kget)][[CODE](https://github.com/ScSteffen/Publication-GeoLoRA-Geometric-integration-for-parameter-efficient-fine-tuning)]|
@@ -125,7 +122,7 @@
 |2025|MLAS-LoRA: Language-Aware Parameters Detection and LoRA-Based Knowledge Transfer for Multilingual Machine Translation|MLAS-LoRA|ACL|[[PDF](https://aclanthology.org/2025.acl-long.762.pdf)]|
 |2025|MobiLoRA: Accelerating LoRA-based LLM Inference on Mobile Devices via Context-aware KV Cache Optimization|MobiLoRA|ACL|[[PDF](https://aclanthology.org/2025.acl-long.1140.pdf)]|
 |2025|Parameter-Efficient Fine-Tuning via Circular Convolution|$C^3A$|ACL|[[PDF](https://arxiv.org/pdf/2407.19342)]|
-|2025|DenseLoRA: Dense Low-Rank Adaptation of Large Language Models|DenseLoRA|ACL|[[PDF](https://arxiv.org/pdf/2505.23808)][[CODE](https://arxiv.org/pdf/2505.23808)]|
+|2025|DenseLoRA: Dense Low-Rank Adaptation of Large Language Models|DenseLoRA|ACL|[[PDF](https://arxiv.org/pdf/2505.23808)][[CODE](https://github.com/mulin-ahu/DenseLoRA)]|
 |2025|TableLoRA: Low-rank Adaptation on Table Structure Understanding for Large Language Models|TableLoRA|ACL|[[PDF](https://arxiv.org/pdf/2503.04396)][[CODE](https://github.com/microsoft/TableLoRA)]|
 |2025|RoCoFT: Efficient Finetuning of Large Language Models with Row-Column Updates|RoCoFT|ACL|[[PDF](https://aclanthology.org/2025.acl-long.1293.pdf)][[CODE](https://github.com/Kowsher/RoCoFT)]|
 |2025|LoRMA: Low-Rank Multiplicative Adaptation for LLMs|LoRMA|ACL Findings|[[PDF](https://arxiv.org/pdf/2506.07621)][[CODE](https://github.com/Exploration-Lab/LoRMA)]|
@@ -148,13 +145,13 @@
 |2026|LoRAFusion: Efficient LoRA Fine-Tuning for LLMs|LoRAFusion|EuroSys|[[PDF](https://arxiv.org/pdf/2510.00206)][[CODE](https://github.com/CentML/lorafusion)]|
 |2026|RoSA: Enhancing Parameter-Efficient Fine-Tuning via RoPE-aware Selective Adaptation in Large Language Models|RoSA|AAAI|[[PDF](https://arxiv.org/pdf/2511.21733)][[CODE](https://github.com/Applied-Machine-Learning-Lab/RoSA)]|
 |2026|GateRA: Token-Aware Modulation for Parameter-Efficient Fine-Tuning|GateRA|AAAI|[[PDF](https://arxiv.org/pdf/2511.17582)]|
-|2026|LoRA-S: An Efficient Low Rank Adaptation scheme via Sylvester equation|LoRA-S|ICLR|[[[PDF](https://openreview.net/pdf?id=Guo2XGgxZA)][[CODE](https://gitee.com/sanjin998/lora_s)]|
+|2026|LoRA-S: An Efficient Low Rank Adaptation scheme via Sylvester equation|LoRA-S|ICLR|[[PDF](https://openreview.net/pdf?id=Guo2XGgxZA)][[CODE](https://gitee.com/sanjin998/lora_s)]|
 |2026|E²LoRA: Efficient and Effective Low-Rank Adaptation with Entropy-Guided Adaptive Sharing|E²LoRA|ICLR|[[PDF](https://openreview.net/pdf?id=IQttyo0460)]|
 |2026|Bi-LoRA: Efficient Sharpness-Aware Minimization for Fine-Tuning Large-Scale Models|Bi-LoRA|ICLR|[[PDF](https://openreview.net/pdf?id=zoYPlgX1bH)][[CODE](https://github.com/CrazyElements/Bi-LoRA)]|
 |2026|BoRA: Towards More Expressive Low-Rank Adaptation with Block Diversity|BoRA|ICLR|[[PDF](https://openreview.net/pdf?id=eUMJXFgMjM)]|
 |2026|BA-LoRA: Bias-Alleviating Low-Rank Adaptation to Mitigate Catastrophic Inheritance in Large Language Models|BA-LoRA|ICLR|[[PDF](https://openreview.net/pdf?id=q0X9SiXiRO)]|
 |2026|IGU-LoRA: Adaptive Rank Allocation via Integrated Gradients and Uncertainty-Aware Scoring|IGU-LoRA|ICLR|[[PDF](https://openreview.net/pdf?id=MnToYQx9My)][[CODE](https://github.com/withyou12/igulora)]|
-|2026|LoFT: Low-Rank Adaptation That Behaves Like Full Fine-Tuning|LoFT|ICLR|[[PDF](https://openreview.net/pdf?id=86P3sb1dpr)][[CODE](https://openreview.net/pdf?id=86P3sb1dpr)]|
+|2026|LoFT: Low-Rank Adaptation That Behaves Like Full Fine-Tuning|LoFT|ICLR|[[PDF](https://openreview.net/pdf?id=86P3sb1dpr)][[CODE](https://github.com/tnurbek/loft)]|
 |2026|SumRA: Parameter Efficient Fine-tuning with Singular Value Decomposition and Summed Orthogonal Basis|SumRA|ICLR|[[PDF](https://openreview.net/pdf?id=v23Pqcm6qp)]|
 |2026|MoSA: Mosaic Shared Adaptation of Large Language Models|MoSA|ICLR|[[PDF](https://openreview.net/pdf?id=jg8JIKBAlb)]|
 |2026|PiCa: Parameter-Efficient Fine-Tuning with Column Space Projection|PiCa|ICLR|[[PDF](https://openreview.net/pdf?id=32G5SjCAMV)]|
